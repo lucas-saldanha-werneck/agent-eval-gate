@@ -4,6 +4,6 @@
   "description": "Offline regression gate for LLM agent tool-call traces. Exits non-zero in CI when a change breaks a case.",
   "type": "module",
   "bin": { "agent-eval-gate": "src/cli.mjs" },
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
   "license": "MIT"
 }
