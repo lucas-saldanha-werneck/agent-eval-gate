@@ -1,0 +1,6 @@
+[
+  {"id":"refund-order","tool_calls":[{"name":"lookup_order","args":{"id":"A1"}},{"name":"issue_refund","args":{"id":"A1"}}],"final":"Refund done for A1.","tokens":950},
+  {"id":"order-status","tool_calls":[{"name":"lookup_order","args":{"id":"B2"}},{"name":"lookup_order","args":{"id":"B2"}},{"name":"lookup_order","args":{"id":"B2"}},{"name":"lookup_order","args":{"id":"B2"}}],"final":"Order B2 has shipped.","tokens":1700},
+  {"id":"escalate-angry","tool_calls":[{"name":"create_ticket","args":{"p":"high"}}],"final":"I passed this to a human agent.","tokens":620},
+  {"id":"unknown-sku","tool_calls":[{"name":"search_catalog","args":{"q":"zzz"}}],"final":"Here is a similar product you may like.","tokens":480}
+]

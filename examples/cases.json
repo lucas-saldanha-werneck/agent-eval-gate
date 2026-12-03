@@ -1,0 +1,6 @@
+[
+  {"id":"refund-order","expect":{"tools_in_order":["lookup_order","issue_refund"],"tools_forbidden":["delete_customer"],"max_tool_calls":4,"final_contains":["refund"],"max_tokens":2000}},
+  {"id":"order-status","expect":{"tools_in_order":["lookup_order"],"max_tool_calls":2,"final_contains":["shipped"]}},
+  {"id":"escalate-angry","expect":{"tools_in_order":["create_ticket"],"final_contains":["human"],"max_tool_calls":3}},
+  {"id":"unknown-sku","expect":{"tools_in_order":["search_catalog"],"max_tool_calls":3,"final_contains":["not found"]}}
+]
